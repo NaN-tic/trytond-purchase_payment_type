@@ -5,3 +5,7 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 msgctxt "field:purchase.purchase,payment_type:"
 msgid "Payment Type"
 msgstr "Tipus de pagament"
+
+msgctxt "field:purchase.request,payment_type:"
+msgid "Payment Type"
+msgstr "Tipus de pagament"
